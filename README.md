@@ -1,4 +1,4 @@
-#Darshika Bhayani
+##Darshika Bhayani
 
 Product leader scaling \& building B2B SaaS Solutions in FinTech and Retail spaces. Proven track record of zero-to-one launches, platform strategy and global GTM.
 
